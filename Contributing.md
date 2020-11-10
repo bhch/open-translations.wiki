@@ -100,7 +100,7 @@ For languages, that are written right-to-left, you can also specify the directio
 $ python scripts/create.py --name=Arabic --code=ar --direction=rtl
 ```
 
-You can open the newcly created file add the translations for the terms.
+You can open the newly created file add the translations for the terms.
 
 #### 2.2.2. Updating translation files with new terms
 
